@@ -1,0 +1,41 @@
+# Requirements for IS794 Daraz Multimodal Sentiment (Group 05)
+# Install with: pip install -r requirements.txt
+# torch/torchvision versions match the Kaggle environment used for the experiments;
+# other packages are unpinned (the notebook installs the latest versions).
+
+# --- Deep learning ---
+torch==2.8.0
+torchvision==0.23.0
+timm
+transformers
+sentencepiece
+
+# --- Hyperparameter tuning ---
+optuna
+
+# --- Data handling and classical ML ---
+numpy
+pandas
+scipy
+scikit-learn
+
+# --- Data acquisition and text processing ---
+huggingface_hub
+ijson
+wordfreq
+
+# --- Images and visualization ---
+pillow
+matplotlib
+seaborn
+
+# --- Deployment (Gradio web app) ---
+gradio>=5
+
+# --- Notebook ---
+jupyter
+
+# Notes:
+# - "spaces" (Hugging Face ZeroGPU) is only needed when deploying to Hugging Face Spaces,
+#   where it is already provided.
+# - "kaggle_secrets" is only available inside a Kaggle notebook.
